@@ -15,7 +15,7 @@
 </head>
 <body>
     <header>
-        <img src="images/wizzy-logo.jpg" alt="Boss Wizzy Logo" height="40" width="40">
+        <img src="images/wizzy-logo.webp" alt="Boss Wizzy Logo" height="40" width="40">
     </header>
     <hr>
     <main>
@@ -35,7 +35,7 @@
         
             <figure>
                 <video width="600" autoplay muted loop style="border-radius: 20px;">
-                <source src="media/planet.mp4" type="video/mp4">
+                <source src="media/planet.webm" type="video/mp4">
                 Your browser does not support the Video tag
             </video>
             <figcaption>Planets rotating around their orbits in space.</figcaption>
@@ -50,7 +50,7 @@
             <p>Each planet in our solar system has unique physical characteristics. Visual comparisons help highlight how vastly different terrestrial planets are from gas giants and ice giants.</p>
 
             <figure>
-                <img src="images/planets.jpg" alt="The solar system with planets aranged in their orbit in space" width="600" style="border-radius: 20px;">
+                <img src="images/planets.webp" alt="The solar system with planets aranged in their orbit in space" width="600" style="border-radius: 20px;">
                 <figcaption>The solar system with planets in space rotating round their orbit</figcaption>
             </figure>
         </div>
@@ -159,13 +159,13 @@
 
         <form action="https://formsubmit.co/bosswizzy.bw@gmail.com" method="post">
             <label for="Full Name">Full Name*</label><br>
-            <input type="text" placeholder="Full Name" minlength="10" maxlength="20" required>
+            <input id="Full Name" type="text" placeholder="Full Name" minlength="10" maxlength="20" required>
             <br><br>
             <label for="Email">Email*</label><br>
-            <input type="email" placeholder="example@example.com" required>
+            <input id="Email" type="email" placeholder="example@example.com" required>
             <br><br>
-            <label for="Full Name">City*</label><br>
-            <select name="Choose City" required>
+            <label for="City">City*</label><br>
+            <select id="City" name="Choose City" required>
                 <option value="city">Abia</option>
                 <option value="city">Adamawa</option>
                 <option value="city">Akwa Ibom</option>
@@ -206,26 +206,26 @@
             </select>
             <br><br>
             <label for="phone">Phone Number*</label><br>
-            <input type="tel" maxlength="11" pattern="[0-9]{11}" inputmode="numeric" required placeholder="Please enter a valid phone number.">
+            <input id="phone" type="tel" maxlength="11" pattern="[0-9]{11}" inputmode="numeric" required placeholder="Please enter a valid phone number.">
             <br><br>
             <label for="Messages">Messages*</label><br>
-            <textarea name="Messages" rows="5" placeholder="Enter your message" maxlength="100" required></textarea><br>
+            <textarea id="Messages" name="Messages" rows="5" placeholder="Enter your message" maxlength="100" required></textarea><br>
             100 Characters
 
             <p>How should we contact you?</p>
-            <input type="radio" name="contact" required>
-            <label for="phone">Phone</label>
-            <input type="radio" name="contact" required>
-            <label for="email">Email</label>
-            <input type="radio" name="contact" required>
+            <input id="phoneinput" type="radio" name="contact" required>
+            <label for="phoneinput">Phone</label>
+            <input id="emailinput" type="radio" name="contact" required>
+            <label for="emailinput">Email</label>
+            <input id="both" type="radio" name="contact" required>
             <label for="both">Both</label>
 
             <p>How did you hear about us?</p>
-            <input type="checkbox">
+            <input id="friend" type="checkbox">
             <label for="friend">Friend</label>
-            <input type="checkbox" name="feedback">
+            <input id="TS Academy" type="checkbox" name="feedback">
             <label for="TS Academy">TS Academy</label>
-            <input type="checkbox" name="feedback">
+            <input id="others" type="checkbox" name="feedback">
             <label for="others">Others</label>
             <br><br>
             <button type="submit">Submit</button>
@@ -242,10 +242,10 @@
             <h2>About</h2>
 
             <ul>
-                <li><a href="#fact">Planetary Fact</a></li><br>
-                <li><a href="#gallery">Gallery</a></li><br>
-                <li><a href="#">World Records</a></li><br>
-                <li><a href="#">Guides</a></li><br>
+                <li><a href="#fact">Planetary Fact</a> <br></li>
+                <li><a href="#gallery">Gallery</a> <br></li>
+                <li><a href="#">World Records</a> <br></li>
+                <li><a href="#">Guides</a> <br></li>
             </ul>
         </div>
         
